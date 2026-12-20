@@ -1385,3 +1385,93 @@ body {
         font-size: 14px;
     }
 }
+/* Project Icon Images */
+
+.project-icon-image {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #171b3d, #353078);
+}
+
+.project-icon-image i {
+    font-size: 75px;
+    color: #8275ff;
+    transition: 0.3s ease;
+}
+
+.project-card:hover .project-icon-image i {
+    transform: scale(1.15);
+    color: #12c5df;
+}
+.project-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.04);
+}
+/* ===== SKILLS MOBILE RESPONSIVE FIX ===== */
+
+@media screen and (max-width: 600px) {
+
+    .skills-section {
+        display: block !important;
+        width: 100% !important;
+        padding: 45px 15px !important;
+        overflow: hidden;
+    }
+
+    /* Heading full width at top */
+    .skills-title {
+        display: block !important;
+        width: 100% !important;
+        text-align: center !important;
+        font-size: 36px !important;
+        line-height: 1.2 !important;
+        margin: 0 0 30px !important;
+        padding: 0 !important;
+    }
+
+    /* Skills grid below heading */
+    .skills-grid {
+        display: grid !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 14px !important;
+        margin: 0 auto !important;
+    }
+
+    /* Individual skill cards */
+    .skill-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        min-height: 125px !important;
+        padding: 15px 8px !important;
+    }
+
+    .skill-card img {
+        width: 42px !important;
+        height: 42px !important;
+        max-width: 100%;
+    }
+
+    .skill-card span {
+        font-size: 14px !important;
+        text-align: center;
+        overflow-wrap: break-word;
+    }
+}
