@@ -1096,3 +1096,292 @@ section, div, canvas {
 body {
   /*  overflow-x: hidden;*/
 }
+
+/* AI/ML Skills Tags */
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-tags span {
+    padding: 9px 15px;
+    border-radius: 8px;
+    background: rgba(99, 102, 241, 0.12);
+    border: 1px solid rgba(99, 102, 241, 0.3);
+    color: var(--text);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.skill-tags span:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.skill-category h3 {
+    color: var(--primary);
+    margin-bottom: 22px;
+    font-size: 1.3rem;
+}
+/* SKILLS SECTION */
+
+.skills-section {
+    width: 100%;
+    padding: 60px 3%;
+}
+
+.skills-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 28px;
+    color: var(--light);
+}
+
+/* Main Full Width Box */
+
+.skills-box {
+    width: 100%;
+    padding: 22px;
+    border-radius: 16px;
+    background: rgba(90, 40, 150, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+}
+
+/* Skills Grid */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 18px;
+}
+
+/* Individual Skill Card */
+
+.skill-card {
+    min-height: 115px;
+    padding: 15px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background: rgba(8, 5, 25, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.skill-card img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.skill-card span {
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--primary);
+    box-shadow: 0 8px 25px rgba(120, 70, 255, 0.3);
+}
+
+.skill-card:hover img {
+    transform: scale(1.15);
+}
+
+/* YOLO Logo */
+
+.text-logo {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #7b2ff7, #4c00c9);
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+    .skills-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .skills-section {
+        padding: 45px 15px;
+    }
+
+    .skills-title {
+        font-size: 26px;
+    }
+
+    .skills-box {
+        padding: 14px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .skill-card {
+        min-height: 105px;
+    }
+}
+
+/* ================= SKILLS SECTION ================= */
+
+.skills-section {
+    width: 100%;
+    padding: 55px 5%;
+    /* background: #1b263b; */
+}
+
+/* Heading */
+
+.skills-title {
+    text-align: center;
+    font-size: clamp(42px, 6vw, 90px);
+    font-weight: 800;
+    margin-bottom: 25px;
+
+    background: linear-gradient(90deg, #6965ff, #12c5df);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Skills Grid */
+
+.skills-grid {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Individual Cards */
+
+.skill-card {
+    min-height: 150px;
+    padding: 20px 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    background: #09091d;
+    border: 1px solid rgba(255,255,255,0.04);
+    border-radius: 15px;
+
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.skill-card img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.skill-card span {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* YOLO Logo */
+
+.skill-text-logo {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg, #7b2ff7, #4c00c9);
+    color: white;
+    border-radius: 13px;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+/* Hover Effect */
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    background: #11112d;
+    border-color: #6965ff;
+    box-shadow: 0 10px 30px rgba(80, 80, 255, 0.2);
+}
+
+.skill-card:hover img {
+    transform: scale(1.15);
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+    .skills-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 18px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .skills-section {
+        padding: 45px 18px;
+    }
+
+    .skills-title {
+        font-size: 40px;
+        margin-bottom: 25px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .skill-card {
+        min-height: 120px;
+    }
+
+    .skill-card img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .skill-card span {
+        font-size: 14px;
+    }
+}
