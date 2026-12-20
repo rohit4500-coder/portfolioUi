@@ -245,7 +245,7 @@
         });
 
   function typeWriter() {
-      const texts = ['Frontend Developer', 'UI/UX Enthusiast', 'Problem Solver', 'Creative Coder'];
+      const texts = ['Aspiring AI/ML Engineer','Machine Learning Enthusiast','Deep Learning Explorer','AI Research Enthusiast'];
       let textIndex = 0;
       let charIndex = 0;
       let isDeleting = false;
